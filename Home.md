@@ -4,7 +4,9 @@ Welcome to the NJDollar wiki!
 
 NJDollar   is a  Most  Advanced   Technology   
 
-NJDOLLAR is  otherwise   known  as  JAS. JAS is the Another Section like JDollar Section
+NJDOLLAR is  otherwise   known  as  JAS. JAS is the  Parent  of  Jdollar(J$)  Technology.
+
+like   OAK  is  the   parent  of  JAVA  technology.
 
 
 
