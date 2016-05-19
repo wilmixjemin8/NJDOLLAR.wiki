@@ -11,7 +11,7 @@ NJDOLLAR is  otherwise   known  as  JAS. JAS is the Another Section like JDollar
 JAS 
 ---
 
-JAS   is  the   Technology   invented   in  JDollar(J$)  by  wilmix  jemin j  at  nov  2015.
+JAS   is  the   Technology   invented     by  wilmix  jemin j  at  nov  2015.
 
 
 Advantages:
