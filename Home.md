@@ -8,7 +8,7 @@ NJDOLLAR is  otherwise   known  as  JAS. JAS is the  Parent  of  Jdollar(J$)  Te
 
 like   OAK  is  the   parent  of  JAVA  technology.
 
-
+JAS  Researchproject  period:  (2000- 2007; modified  in year  2013  and  2016}
 
 JAS 
 ---
