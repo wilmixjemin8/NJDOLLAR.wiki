@@ -18,7 +18,7 @@ JAS   is  the   Technology   invented     by  wilmix  jemin j.
 
 JAS   is   one  of  the   Cross Technology.
 
-JAS  Research Project period: [2004 -2007,2013,2016] 
+JAS  Research Project period: [2000 -2007,2013,2016] 
 
 
 
