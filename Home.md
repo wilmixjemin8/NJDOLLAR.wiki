@@ -13,7 +13,13 @@ like   OAK  is  the   parent  of  JAVA  technology.
 JAS 
 ---
 
-JAS   is  the   Technology   invented     by  wilmix  jemin j  at  Sep  2013.
+JAS   is  the   Technology   invented     by  wilmix  jemin j.
+
+
+JAS   is   one  of  the   Cross Technology.
+
+JAS  Research Project period: [2004 -2007,2013,2016] 
+
 
 
 Advantages:
