@@ -13,7 +13,7 @@ like   OAK  is  the   parent  of  JAVA  technology.
 JAS 
 ---
 
-JAS   is  the   Technology   invented     by  wilmix  jemin j.
+JAS   is  the   Technology   invented     by  wilmix  jemin j in C/C++.
 
 
 JAS   is   one  of  the   Cross Technology.
