@@ -13,11 +13,12 @@ JAS  Researchproject  period:  (2000- 2007; modified  in year  2013  and  2016}
 JAS 
 ---
 
-JAS   is  the   Technology   invented     by  wilmix  jemin j in C/C++.
+JAS   is  the   Technology   invented     by  wilmix  jemin j.
 
 
-JAS   is   one  of  the   Cross Technology.
+JAS   is   one  of  the  Most  Advanced  technology  with  most powerful
 
+Advanced Business. with   1000000000000000000 JSWORD
 
 
 Advantages:
