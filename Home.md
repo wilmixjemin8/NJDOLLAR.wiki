@@ -4,7 +4,7 @@ Welcome to the NJDollar wiki!
 
 JAS   is a  Most  Advanced   Technology   
 
- JAS is the  Parent  of  JAS(J$)  Technology.
+ 
 
 like   OAK  is  the   parent  of  JAVA  technology.
 
