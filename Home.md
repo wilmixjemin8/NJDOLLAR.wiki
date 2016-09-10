@@ -139,3 +139,14 @@ GEN  i  = <NEW> GEN ();
 OUTPUT
 ------
 101515100010
+
+
+
+
+Note:
+======
+
+It consists of 1000 modules related to Advanced Business which will be listed later.
+
+JAS consists of 1 billion jsword AdvancedBusiness ; so JAS
+is the most powerful technology in the world and it is greater than any technology.
